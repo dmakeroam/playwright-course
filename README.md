@@ -1,1 +1,1 @@
-Playwright Course
+Playwright Course 1
